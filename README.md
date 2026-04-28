@@ -63,7 +63,7 @@ roslaunch wsg_50_driver wsg_50_tcp_script.launch
 roslaunch wsg_50_driver wsg_50_tcp_script.launch ip:=192.168.1.20
 
 # 指定 IP 和抓取力限制
-roslaunch wsg_50_driver wsg_50_tcp_script.launch ip:=192.168.1.20 force:=10.0
+roslaunch wsg_50_driver wsg_50_tcp_script.launch ip:=192.168.1.20 force:=80.0
 ```
 
 #### 2.2 启动参数说明
@@ -73,8 +73,8 @@ roslaunch wsg_50_driver wsg_50_tcp_script.launch ip:=192.168.1.20 force:=10.0
 | `port` | 1000 | 夹爪端口号 |
 | `protocol` | tcp | 通信协议（tcp 或 udp） |
 | `com_mode` | script | 通信模式 |
-| `rate` | 10.0 | 状态更新频率（Hz），最高 30 Hz |
-| `force` | 10.0 | 抓取力限制（N） |
+| `rate` | 30.0 | 状态更新频率（Hz），最高 30 Hz |
+| `force` | 80.0 | 抓取力限制（N） |
 
 #### 2.3 验证启动成功
 启动成功后，终端会显示类似以下信息：
