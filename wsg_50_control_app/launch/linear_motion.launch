@@ -1,0 +1,8 @@
+<launch>
+  <node name="linear_motion_node" pkg="wsg_50_control_app" type="linear_motion_node" output="screen">
+    <param name="min_position" value="0.0" />
+    <param name="max_position" value="20.0" />
+    <param name="speed" value="200.0" />
+    <param name="rate" value="10.0" />
+  </node>
+</launch>

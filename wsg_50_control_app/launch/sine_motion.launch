@@ -1,0 +1,8 @@
+<launch>
+  <node name="sine_motion_node" pkg="wsg_50_control_app" type="sine_motion_node" output="screen">
+    <param name="amplitude" value="10.0" />
+    <param name="frequency" value="0.5" />
+    <param name="offset" value="50.0" />
+    <param name="rate" value="20.0" />
+  </node>
+</launch>
